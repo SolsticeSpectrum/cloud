@@ -1,0 +1,71 @@
+/* Set the height for body */
+html, body {
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Set the background for the page */
+body {
+    background: url(background.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Use flex for the form */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    width: 500px;
+    margin: auto;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+}
+
+/* Style the label */
+label {
+    margin-bottom: 5px;
+    font-size: large;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* Style the password input box */
+input {
+    padding: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+}
+
+/* Set input box placeholder */
+input::placeholder {
+    color: #ccc;
+    opacity: 1;
+    font-size: 16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* Change input box to file picker on upload page */
+input[type="file"] {
+    width: auto;
+}
+
+/* Style the submit button */
+input[type="submit"] {
+    cursor: pointer;
+    background-color: #00bfff;
+    color: #fff;
+    border: 0;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 10px 20px;
+    width: 102.4%;
+}

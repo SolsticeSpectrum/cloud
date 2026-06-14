@@ -1,0 +1,70 @@
+<!doctype html>
+<html>
+<head>
+<title>Browser</title>
+<style>
+body {
+background: url(background.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+}
+.browser {
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 20px;
+width: 500px;
+margin: auto;
+margin-top: 8px;
+border: 1px solid #ccc;
+border-radius: 5px;
+background-color: #fff;
+}
+h1, h2 {
+margin-bottom: 5px;
+font-size: large;
+font-size: 16px;
+font-weight: bold;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+a {
+color: #00bfff;
+opacity: 1;
+font-size: 16px;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+input {
+padding: 5px;
+margin-bottom: 10px;
+border: 1px solid #ccc;
+border-radius: 5px;
+font-size: 16px;
+width: 100%;
+}
+input[type="submit"] {
+cursor: pointer;
+background-color: #00bfff;
+color: #fff;
+border: 0;
+border-radius: 5px;
+font-size: 16px;
+font-weight: bold;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+padding: 10px 20px;
+width: 100%;
+}
+</style>
+</head>
+<body>
+<div class="browser">
+<h1>Uploaded Files</h1>
+<ul>
+</ul>
+<h2>Upload a File</h2>
+<form action="/upload" method="post" enctype="multipart/form-data">
+<input type="file" name="file" required />
+<input type="submit" value="Upload" />
+</form>
+</div>
+</body>
+</html>
